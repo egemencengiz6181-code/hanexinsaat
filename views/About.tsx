@@ -9,7 +9,7 @@ export default function About({ lang }: { lang: Lang }) {
     <>
       <PageHero img="v-2" title={t.title} />
       <section className="wrap sec"><p className="statement">{t.lead}</p></section>
-      <section className="wrap story sec-b"><Img name="hakkimizda" alt="" sizes="(max-width: 900px) 100vw, 40vw" /><div className="prose">{t.story.map((p) => <p key={p}>{p}</p>)}</div></section>
+      <section className="wrap story sec-b"><Img name="bulvar-dikey" alt="" sizes="(max-width: 900px) 100vw, 40vw" /><div className="prose">{t.story.map((p) => <p key={p}>{p}</p>)}</div></section>
       {[t.mission, t.vision].map((m, k) => (
         <section key={m.title} className={`creed ${k ? "alt" : ""}`}>
           <Img name={k ? "dis-17" : "v-4"} alt="" sizes="(max-width: 900px) 100vw, 45vw" />

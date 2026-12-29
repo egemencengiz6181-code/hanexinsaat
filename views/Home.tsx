@@ -44,7 +44,7 @@ export default function Home({ lang }: { lang: Lang }) {
       </section>
 
       <section className="record">
-        <Img name="hakkimizda" alt="" sizes="(max-width: 900px) 100vw, 50vw" />
+        <Img name="v-3" alt="" sizes="(max-width: 900px) 100vw, 50vw" />
         <div>
           <p className="big">{t.record.value}</p>
           <p>{t.record.text}</p>
