@@ -98,4 +98,5 @@
   .lp-bar .btn { min-height: 50px; padding-inline: 12px; }
   .lp-bar[hidden] { display: none; }
   .lp-consent { inset: 72px 12px auto; width: auto; padding: 14px 16px; }
+  .lp-legal ~ .lp-consent { inset: auto 12px 12px; }
 }
