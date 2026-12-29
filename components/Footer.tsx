@@ -14,7 +14,7 @@ export default function Footer({ lang }: { lang: Lang }) {
         <div><h2>{c.footer.social}</h2>{site.social.map(([n, u]) => <a key={n} href={u} target="_blank" rel="noopener">{n}</a>)}</div>
         <div><h2>{c.footer.contact}</h2><a href={site.tel}>{site.phone}</a><a href={`mailto:${site.email}`}>{site.email}</a><a href={mapsLink(site.address)} target="_blank" rel="noopener">{site.address}</a></div>
       </div>
-      <p className="wrap legal">© {new Date().getFullYear()} Hanex İnşaat. {c.footer.rights}</p>
+      <div className="wrap legal"><p>© {new Date().getFullYear()} Hanex İnşaat. {c.footer.rights}</p><a href="https://www.reneedesignlab.com" target="_blank" rel="noopener">by Renee DesignLab</a></div>
     </footer>
   );
 }
